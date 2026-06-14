@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RadioGroup xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:background="#E1EFE3">
+
+    <RadioButton android:id="@+id/opt_math" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Math" android:textColor="#1B2A1E"/>
+    <RadioButton android:id="@+id/opt_tap" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tap Challenge" android:textColor="#1B2A1E"/>
+    <RadioButton android:id="@+id/opt_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Find the Color" android:textColor="#1B2A1E"/>
+    <RadioButton android:id="@+id/opt_typing" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Typing" android:textColor="#1B2A1E"/>
+    <RadioButton android:id="@+id/opt_shake" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Shake" android:textColor="#1B2A1E"/>
+    <RadioButton android:id="@+id/opt_none" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="None" android:checked="true" android:textColor="#1B2A1E"/>
+
+</RadioGroup>
+
